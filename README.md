@@ -1,5 +1,7 @@
 # Sample Repo: Tests Running in GitHub Actions
 
+![Tests](https://github.com/380600107lsc-dotcom/ci-demo/actions/workflows/test.yml/badge.svg)
+
 A tiny Python module (`calculator.py`), its unit tests, and a workflow that runs the tests on every push. No dependencies to install.
 
 ## 1. Run the tests locally
